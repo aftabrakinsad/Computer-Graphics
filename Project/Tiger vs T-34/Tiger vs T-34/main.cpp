@@ -1800,15 +1800,15 @@ int main(int argc, char** argv)
     SetConsoleTextAttribute(h, 3);
     cout << "Group Members:" << endl;
     cout << "============================================================="<<endl;
-    cout <<"| AFTAB, RAKIN SAD           |    20-41991-1    |           |"<<endl;
+    cout <<"| AFTAB, RAKIN SAD           |    XX-XXXXX-X    |           |"<<endl;
     cout <<"|___________________________________________________________|"<<endl;
-    cout <<"| HAMIM, MD. ASHADUZZAMAN    |    20-42062-1    |           |"<<endl;
+    cout <<"| HAMIM, MD. ASHADUZZAMAN    |    XX-XXXXX-X    |           |"<<endl;
     cout <<"|___________________________________________________________|"<<endl;
-    cout <<"| SARKAR, ANONNYA            |    20-42600-1    | Group - 4 |"<<endl;
+    cout <<"| SARKAR, ANONNYA            |    XX-XXXXX-X    | Group - 4 |"<<endl;
     cout <<"|___________________________________________________________|"<<endl;
-    cout <<"| HAMID, MD.ABDUL            |    20-42602-1    |           |"<<endl;
+    cout <<"| HAMID, MD.ABDUL            |    XX-XXXXX-X    |           |"<<endl;
     cout <<"|___________________________________________________________|"<<endl;
-    cout <<"| SHADHIN, MD YOUSUF ALI     |    20-42783-1    |           |"<<endl;
+    cout <<"| SHADHIN, MD YOUSUF ALI     |    XX-XXXXX-X    |           |"<<endl;
     cout << "============================================================="<<endl<<endl<<endl;
 
     SetConsoleTextAttribute(h, 4);
